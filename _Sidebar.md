@@ -5,6 +5,7 @@
 <summary>
 DataSkopAR.Entites
 </summary>
+[DataSkopAR.Entities.Visualizations](https://github.com/Dataskop/dataskop-ar/wiki/DataSkopAR.Entities.Visualizations)
 DataSkopAR.Entites.Visualizations
 </details>
 
