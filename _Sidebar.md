@@ -4,8 +4,4 @@
 <ul><li>Sub-Page #01</li></ul>
 
 ## [Guides](https://github.com/Dataskop/dataskop-ar/wiki/Guides)
-<ul>
-<li>
 [Dataskop Environment Variable](https://github.com/Dataskop/dataskop-ar/wiki/Setting-Dataskop-Environment-Variable)
-</li>
-</ul>
