@@ -3,7 +3,7 @@
 ## [Documentation](https://github.com/Dataskop/dataskop-ar/wiki/Documentation)
 <details>
 <summary>
-<b>DataSkopAR.Entites</b>
+<b>DataSkopAR.Entities</b>
 </summary>
 <a href="https://github.com/Dataskop/dataskop-ar/wiki/DataSkopAR.Entities.Visualizations">DataSkopAR.Entities.Visualizations</a>
 </details>
