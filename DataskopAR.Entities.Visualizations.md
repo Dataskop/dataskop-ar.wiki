@@ -1,10 +1,10 @@
 # Visualization Class
 
 ## Namespace
-DataSkopAR.Entities.Visualizations
+DataskopAR.Entities.Visualizations
 
 ## Description
-This abstract base class represents a visualization object in the DataSkopAR system. It provides the basic structure and functionality for all visualization objects.
+This abstract base class represents a visualization object in the DataskopAR system. It provides the basic structure and functionality for all visualization objects.
 
 ## Fields
 
