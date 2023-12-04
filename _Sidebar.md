@@ -6,6 +6,6 @@
 ## [Guides](https://github.com/Dataskop/dataskop-ar/wiki/Guides)
 <ul>
 <li>
-[Dataskop](https://github.com/Dataskop/dataskop-ar/wiki/Setting-Dataskop-Environment-Variable-[Windows])
+[Dataskop Environment Variable](https://github.com/Dataskop/dataskop-ar/wiki/Setting-Dataskop-Environment-Variable)
 </li>
 </ul>
