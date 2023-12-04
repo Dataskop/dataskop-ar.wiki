@@ -1,5 +1,3 @@
-# Overview
-
 ## [Home](https://github.com/Dataskop/dataskop-ar/wiki)
 
 ## [Documentation](https://github.com/Dataskop/dataskop-ar/wiki/Documentation)
