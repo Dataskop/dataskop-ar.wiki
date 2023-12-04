@@ -3,9 +3,9 @@
 ## [Documentation](https://github.com/Dataskop/dataskop-ar/wiki/Documentation)
 <details>
 <summary>
-<b>DataSkopAR.Entities</b>
+<b>DataskopAR.Entities</b>
 </summary>
-<a href="https://github.com/Dataskop/dataskop-ar/wiki/DataSkopAR.Entities.Visualizations">DataSkopAR.Entities.Visualizations</a>
+<a href="https://github.com/Dataskop/dataskop-ar/wiki/DataskopAR.Entities.Visualizations">DataskopAR.Entities.Visualizations</a>
 </details>
 
 
