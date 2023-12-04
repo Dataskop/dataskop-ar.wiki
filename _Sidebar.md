@@ -5,7 +5,7 @@
 <summary>
 DataSkopAR.Entites
 </summary>
-<summary>DataSkopAR.Entites.Visualizations</summary>
+DataSkopAR.Entites.Visualizations
 </details>
 
 
