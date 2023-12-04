@@ -1,4 +1,4 @@
-### Welcome to the DataSkop AR wiki!
+### Welcome to the Dataskop AR wiki!
 
 The wiki is divided in two parts: 
 * [Code Documentation](https://github.com/Dataskop/dataskop-ar/wiki/Documentation) 
