@@ -3,13 +3,13 @@
 ## [Documentation](https://github.com/Dataskop/dataskop-ar/wiki/Documentation)
 <details>
 <summary>
-<b>[Unity Project](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project)</b>
+<b><a href="https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project">Unity Project</a></b>
 </summary>
 <a href="https://github.com/Dataskop/dataskop-ar/wiki/DataskopAR.Entities.Visualizations">DataskopAR.Entities.Visualizations</a>
 </details>
 <details>
 <summary>
-<b>[Code](https://github.com/Dataskop/dataskop-ar/wiki/Code-Documentation)</b>
+<b><a href="https://github.com/Dataskop/dataskop-ar/wiki/Code-Documentation">Code</a></b>
 </summary>
 <a href="https://github.com/Dataskop/dataskop-ar/wiki/DataskopAR.Entities.Visualizations">DataskopAR.Entities.Visualizations</a>
 </details>
