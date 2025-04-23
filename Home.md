@@ -19,7 +19,7 @@ This tool was created during a research project to display situated visualizatio
 
 The project uses a specific backend that was created during the research project. At this point, DataskopAR relies on this backend to work, so a guide on how to set up the backend is on an external site found here: https://dataskop.fhstp.ac.at/en/results/setup-guide
 
-DataskopAR was created using the Unity Engine (Version 6) and ARFoundation to support Augmented Reality across Android and iOS. The latest apk release can be downloaded here: https://github.com/Dataskop/dataskop-ar/releases/tag/v1.3.42
+DataskopAR was created using the Unity Engine (Version 6) and ARFoundation to support Augmented Reality across Android and iOS. The latest apk release can be downloaded here: https://github.com/Dataskop/dataskop-ar/releases/tag/v1.3.42 (latest release from 23-04-2025)
 
 To deploy the app on iOS it is currently required to build the app yourself.
 
