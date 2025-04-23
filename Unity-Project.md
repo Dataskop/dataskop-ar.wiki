@@ -142,7 +142,7 @@ A 2D Sprite similar to the Dot Visualization, but the area of the sprite is dete
 
 #### Radial Bar
 
-A 2D sprite that includes all available attributes with their latest measurement and displays it in a radial bar around the center. It is possible to switch through the attributes by swiping left or right and see information about each value on the display.
+A 2D sprite that includes all available attributes with their latest measurement and displays it in a radial bar around the center. It is possible to switch through the attributes by swiping left or right and see information about each value on the display. It displays the current color-coded attribute, its name, min/max range, the latest value and its date. It also has indicators for left and right swipe interactions.
 
 <img src="https://github.com/user-attachments/assets/e8dbfaf7-7f9c-411b-8af7-7af82e6b78a0" height="256">
 
