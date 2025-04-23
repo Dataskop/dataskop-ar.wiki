@@ -1,5 +1,3 @@
-This page will guide you through the Unity Project itself.
-
 ## Contents
 
 * Data handling
