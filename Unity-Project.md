@@ -2,11 +2,7 @@
 
 * [Folder Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#folder-structure)
 * [Scene Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#world-scene-structure)
-* Data handling
-* Datapoints
-* Visualizations
-* User Interface
-* Misc.
+* [Prefabs & Scriptable Objects](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#prefabs--scriptable-objects)
 
 ## Folder Structure
 
