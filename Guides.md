@@ -1,3 +1,20 @@
 Collection of guides to use for the Dataskop AR project.
 
-* [Dataskop Environment Variable](https://github.com/Dataskop/dataskop-ar/wiki/Setting-Dataskop-Environment-Variable)
+## Contents
+
+* [How do I add a new visualization?]()
+* [Setting up Mapbox]()
+* [Setting a Dataskop Env Variable]()
+
+
+
+
+## Setting Dataskop Environment Variable
+
+Using a user defined Dataskop environment variable you can run the app scene directly in the Unity Editor without going through the Login process.
+
+On Windows:
+
+1. Press `Win + R` and run `cmd`.
+2. Enter `setx DATASKOP_TOKEN [YourAccessToken]`
+3. Restart Unity Editor
