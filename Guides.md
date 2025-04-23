@@ -4,7 +4,7 @@ Collection of guides to use for the Dataskop AR project.
 
 * [How do I add a new visualization?]()
 * [Setting up Mapbox]()
-* [Setting a Dataskop Env Variable]()
+* [Setting a Dataskop Env Variable](https://github.com/Dataskop/dataskop-ar/wiki/Guides#setting-dataskop-environment-variable)
 
 
 
