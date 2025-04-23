@@ -7,13 +7,22 @@
 
 ### What is DataskopAR?
 
+***
+
+
 DataskopAR is a situated visualization tool that works with Augmented Reality to show sensor data based on a pre-configured data structure. It uses real world coordinates provided by sensors to place visualizations in 3D space which can be viewed through a camera on mobile phones or tablets.
 
 ### Why was DataskopAR created?
 
+***
+
+
 This tool was created during a research project to display situated visualizations for sensors and data that were also created and developed during the research.
 
 ### How do I use DataskopAR?
+
+***
+
 
 The project uses a specific backend that was created during the research project. At this point, DataskopAR relies on this backend to work, so a guide on how to set up the backend is on an external site found here: https://dataskop.fhstp.ac.at/en/results/setup-guide
 
