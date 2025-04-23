@@ -170,7 +170,7 @@ The DataPoint is the base object of a device spawned at a point (Latitude/Longit
 
 Visualization Prefabs contain information on how a visualization looks and what it does with the data it receives from the data point. There are currently three basic visualizations implemented and one multivariate visualization which can combine multiple sensors from one device.
 
-To implement new visualizations that has your own functionality and want to make use of the current features, refer to the ['How do I create a new visualization?'](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project) guide.
+To implement new visualizations that has your own functionality and want to make use of the current features, refer to the ['How do I create a new visualization?'](https://github.com/Dataskop/dataskop-ar/wiki/Guides#how-do-i-add-a-new-visualization) guide.
 
 #### Bar
 
