@@ -111,19 +111,19 @@ The project makes use of Prefabs to spawn and change values of pre-configured te
 
 <img src="https://github.com/user-attachments/assets/bdfdd7c7-23bd-4cf5-b0c3-cecc50702b23" height="360">
 
-## DataPoint
+### DataPoint
 
 The DataPoint is the base object of a device spawned at a point (Latitude/Longitude) in world space. It keeps track of the world position and holds its sensor data and visualization.
 
-## Visualizations
+### Visualizations
 
 Visualization Prefabs contain information on how a visualization looks and what it does with the data it receives from the data point. There are currently three basic visualizations implemented and one multivariate visualization which can combine multiple sensors from one device.
 
 To implement new visualizations that has your own functionality and want to make use of the current features, refer to the ['How do I create a new visualization?'](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project) guide.
 
-### VisObjects
+#### VisObjects
 
-#### Bar
+##### Bar
 
 A fully 3D visualization with a fillable bar. Displays its Value, Min/Max Values of the measurement definition, Name and Date of the measurement. With History View enabled the visualization object gets rotated.
 
