@@ -6,7 +6,7 @@
 
 ## Dictionary
 
-As there are some words reused multiple times across the projects it will be helpful to have a reference as what they refer to.
+As there are some words reused multiple times across the projects it will be helpful to have a reference as to what they refer to.
 
 ### Data
 
