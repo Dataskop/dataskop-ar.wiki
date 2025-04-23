@@ -4,6 +4,30 @@
 * [Scene Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#world-scene-structure)
 * [Prefabs & Scriptable Objects](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#prefabs--scriptable-objects)
 
+## Dictionary
+
+As there are some words reused multiple times across the projects it will be helpful to have a reference as what they refer to.
+
+### Data
+
+#### Project
+
+A project contains information about which attributes should be available and which visualizations they support.
+
+#### Device
+
+Multiple Measurement Definitions form a device at a single point in world. Imagine a real world device with multiple sensors in it.
+
+#### Measurement Definition
+
+A definition for all measurements coming from a sensor. This contains one or more Measurement Result Ranges which hold multiple Measurements.
+
+
+#### Measurement
+
+A single measurement that contains a value, a timestamp and a location.
+
+
 ## Folder Structure
 
 <img src="https://github.com/user-attachments/assets/68d1bd60-b16c-4d2f-9278-a400d5d2eef0" height="360">
