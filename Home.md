@@ -1,9 +1,9 @@
 ![dataskop_logo_text](https://github.com/user-attachments/assets/3ff98fa2-ed6d-4fbd-b134-fd5297938bf0)
 
  * [What is DataskopAR?](https://github.com/Dataskop/dataskop-ar/wiki#what-is-dataskopar)
- * [Why was DataskopAR created?](https://github.com/Dataskop/dataskop-ar/wiki#why-was-dataskopar-created-?)
- * [How do I use DataskopAR?](https://github.com/Dataskop/dataskop-ar/wiki#what-is-dataskopar)
- * [How do I work with the DataskopAR project?](https://github.com/Dataskop/dataskop-ar/wiki#what-is-dataskopar)
+ * [Why was DataskopAR created?](https://github.com/Dataskop/dataskop-ar/wiki#why-was-dataskopar-created)
+ * [How do I use DataskopAR?](https://github.com/Dataskop/dataskop-ar/wiki#how-do-i-use-dataskopar)
+ * [How do I work with the DataskopAR project?](https://github.com/Dataskop/dataskop-ar/wiki#how-do-i-work-with-the-dataskopar-project)
 
 ### What is DataskopAR?
 
