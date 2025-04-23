@@ -2,11 +2,11 @@ Collection of guides to use for the Dataskop AR project.
 
 ## Contents
 
-* [How do I add a new visualization?](https://github.com/Dataskop/dataskop-ar/wiki/Guides#how-do-i-add-a-new-visualization)
+* [How do I create a new visualization?](https://github.com/Dataskop/dataskop-ar/wiki/Guides#how-do-i-create-a-new-visualization)
 * [Setting up Mapbox](https://github.com/Dataskop/dataskop-ar/wiki/Guides#setting-up-mapbox)
 * [Setting a Dataskop Env Variable](https://github.com/Dataskop/dataskop-ar/wiki/Guides#setting-dataskop-environment-variable)
 
-## How do I add a new visualization?
+## How do I create a new visualization?
 
 
 ## Setting up Mapbox
