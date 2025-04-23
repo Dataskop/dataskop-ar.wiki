@@ -10,7 +10,7 @@
 
 ## Folder Structure
 
-<img src="https://github.com/user-attachments/assets/68d1bd60-b16c-4d2f-9278-a400d5d2eef0" height="256">
+<img src="https://github.com/user-attachments/assets/68d1bd60-b16c-4d2f-9278-a400d5d2eef0" height="360">
 
 In the main Assets folder of the project there is a sub-folder called Dataskop which includes everything that was created during the research project.
 
