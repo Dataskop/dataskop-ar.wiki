@@ -126,6 +126,18 @@ A fully 3D visualization with a fillable bar. Displays its Value, Min/Max Values
 <img src="https://github.com/user-attachments/assets/d1b14418-1f85-4e88-af94-f56be09e41f8" height="256">
 
 
+#### Dot
+
+A 2D Sprite displayed in the world with the value on it. It displays the Name, Value and the Date of the measurement.
+
+<img src="https://github.com/user-attachments/assets/71d666e1-f1ef-49bb-ab3a-a6a693d62780" height="360">
+
+
+#### Bubble
+
+A 2D Sprite similar to the Dot Visualization, but the area of the sprite is determined by the value that lies between the min and maximum value. It displays the Name, Value and the Date of the measurement.
+
+<img src="https://github.com/user-attachments/assets/c78d4d2b-c382-41cf-9a36-4c93e3ee6f61" height="360">
 
 
 
