@@ -105,6 +105,14 @@ This includes:
 
 The User Interface also handles the distinction between UI and World touches.
 
+## Prefabs / Scriptable Objects
+
+The project makes use of Prefabs to spawn and change values of pre-configured templates.
+
+![Prefabs](https://github.com/user-attachments/assets/bdfdd7c7-23bd-4cf5-b0c3-cecc50702b23)
+
+
+
 
 
 
