@@ -1,8 +1,9 @@
 ## Contents
 
-* [Folder Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#folder-structure)
-* [Scene Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#world-scene-structure)
-* [Prefabs & Scriptable Objects](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#prefabs--scriptable-objects)
+1. [Dictionary](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#dictionary)
+2. [Folder Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#folder-structure)
+3. [Scene Structure](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#world-scene-structure)
+4. [Prefabs & Scriptable Objects](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project#prefabs--scriptable-objects)
 
 ## Dictionary
 
@@ -26,6 +27,36 @@ A definition for all measurements coming from a sensor. This contains one or mor
 #### Measurement
 
 A single measurement that contains a value, a timestamp and a location.
+
+
+### Entities
+
+#### Data Point
+
+A point in world space that contains data and a visualization.
+
+#### Visualization
+
+A visualization of data in world space. Each Data Point can have only one visualization at a time.
+
+#### Visualization Object (Vis Object)
+
+A single entity in a visualization. Usually used to display multiple copies of the visualization during History view.
+
+
+### User Interface
+
+#### Information Card (Info Card)
+
+The slide-able card at the bottom of the screen.
+
+#### Minimap
+
+The small map in the right corner of the app, that is visible when having the information card collapsed.
+
+#### History View
+
+The sliders on the left of the screen after activating the history with the 'Clock' button on the right.
 
 
 ## Folder Structure
