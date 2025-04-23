@@ -121,15 +121,13 @@ Visualization Prefabs contain information on how a visualization looks and what 
 
 To implement new visualizations that has your own functionality and want to make use of the current features, refer to the ['How do I create a new visualization?'](https://github.com/Dataskop/dataskop-ar/wiki/Unity-Project) guide.
 
-#### VisObjects
-
-##### Bar
+#### Bar
 
 A fully 3D visualization with a fillable bar. Displays its Value, Min/Max Values of the measurement definition, Name and Date of the measurement. With History View enabled the visualization object gets rotated.
 
 <img src="https://github.com/user-attachments/assets/2ba4dcfc-c76b-4c47-9bc4-be59fb58252b" height="360">
 
-<img src="https://github.com/user-attachments/assets/d1b14418-1f85-4e88-af94-f56be09e41f8" height="360">
+<img src="https://github.com/user-attachments/assets/d1b14418-1f85-4e88-af94-f56be09e41f8" height="256">
 
 
 
