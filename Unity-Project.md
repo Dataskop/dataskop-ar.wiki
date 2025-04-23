@@ -18,7 +18,7 @@ Folders outside the Dataskop folder contain third party packages, resources and 
 
 ## World Scene Structure
 
-![World Scene Hierarchy](https://github.com/user-attachments/assets/d05afbb5-ecc3-484c-87a4-08db97471aff)
+<img src="https://github.com/user-attachments/assets/d05afbb5-ecc3-484c-87a4-08db97471aff" height="360">
 
 
 
